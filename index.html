@@ -24,13 +24,13 @@
       <button class="nav-toggle" type="button" aria-controls="siteNav" aria-expanded="false">
         Menu
       </button>
-      <nav id="siteNav" aria-label="Main">
-        <a href="index.html#about">About</a><a href="index.html#research">Research</a
-        ><a href="index.html#projects">Projects</a><a href="index.html#experience">Experience</a
+       <nav id="siteNav" aria-label="Main">
+        <a href="index.html#about">About</a><a href="index.html#projects">Projects</a><a href="index.html#experience">Experience</a
         ><a href="index.html#contact">Contact</a
         ><a href="assets/JersonPerezResume.pdf" target="_blank">Resume (PDF)</a>
       </nav>
     </header>
+
 
     <main id="main">
       <!-- ===== Introduction ===== -->
@@ -172,116 +172,110 @@
           </div>
         </div>
       </section>
+
       <!-- ===== Experience ===== -->
+      <!-- Filled note = current job (class "cue--now"), open note = past job -->
       <section class="wrap block" id="experience">
         <h2>Experience</h2>
-        <div>
-          <article class="row">
-            <p>Oct 2026 to present</p>
-            <div>
-              <h3>Stream Team Member, Georgia Tech School of Music</h3>
-              <p>
-                Live audio, multicamera video, recording and livestreaming for concerts, including
-                the Guthman Musical Instrument Competition. OBS, Sony HXR-NX800, Blackmagic
-                switchers and SKAARHOJ PTZ control.
-              </p>
-            </div>
-          </article>
-          <article class="row">
-            <p>Oct 2026 to present</p>
-            <div>
-              <h3>Audio Visual Crew, Georgia Tech Student Center</h3>
-              <p>Equipment checks, projection and room audio troubleshooting, and event support.</p>
-            </div>
-          </article>
-          <article class="row">
-            <p>May 2025 to Apr 2026</p>
-            <div>
-              <h3>Sound Designer, Theatre School at North Coast Rep</h3>
-              <p>Field recording, Foley, synthesis and QLab cue programming.</p>
-            </div>
-          </article>
-          <article class="row">
-            <p>Dec 2024 to May 2025</p>
-            <div>
-              <h3>Sound Design, Company 157</h3>
-              <p>
-                Assistant sound designer, and lead sound designer for the Wagner New Play Festival.
-              </p>
-            </div>
-          </article>
-          <article class="row">
-            <p>Jan to Jun 2025</p>
-            <div>
-              <h3>Assistant Sound Designer, UC San Diego Theatre</h3>
-              <p>Dialogue recording and editing, playback and multi-speaker workflows.</p>
-            </div>
-          </article>
-          <article class="row">
-            <p>UC San Diego</p>
-            <div>
-              <h3>Computer Engineer, KSDT Radio</h3>
-              <p>Broadcast infrastructure, website redesign and digital audio systems.</p>
-            </div>
-          </article>
-        </div>
+        <ol class="cues">
+          <li class="cue cue--now">
+            <p class="cue__date">Oct 2026 to present</p>
+            <h3>Stream Team Member</h3>
+            <p class="cue__place">Georgia Tech School of Music</p>
+            <p>Live audio, multicamera video and livestreaming for concerts.</p>
+          </li>
+          <li class="cue cue--now">
+            <p class="cue__date">Oct 2026 to present</p>
+            <h3>Audio Visual Crew</h3>
+            <p class="cue__place">Georgia Tech Student Center</p>
+            <p>Room audio, projection and event support.</p>
+          </li>
+          <li class="cue">
+            <p class="cue__date">May 2025 to Apr 2026</p>
+            <h3>Sound Designer</h3>
+            <p class="cue__place">Theatre School at North Coast Rep</p>
+            <p>Field recording, Foley, synthesis and QLab programming.</p>
+          </li>
+          <li class="cue">
+            <p class="cue__date">Jan to Jun 2025</p>
+            <h3>Assistant Sound Designer</h3>
+            <p class="cue__place">UC San Diego Theatre</p>
+            <p>Dialogue editing, playback and multi-speaker workflows.</p>
+          </li>
+          <li class="cue">
+            <p class="cue__date">Dec 2024 to May 2025</p>
+            <h3>Sound Design</h3>
+            <p class="cue__place">Company 157</p>
+            <p>Lead sound designer for the Wagner New Play Festival.</p>
+          </li>
+          <li class="cue">
+            <p class="cue__date">UC San Diego</p>
+            <h3>Computer Engineer</h3>
+            <p class="cue__place">KSDT Radio</p>
+            <p>Broadcast infrastructure and digital audio systems.</p>
+          </li>
+        </ol>
       </section>
       <!-- ===== Education and skills ===== -->
       <section class="wrap block" id="education">
         <h2>Education and skills</h2>
         <div>
-          <article class="row">
-            <p>Aug 2026 to present</p>
-            <div>
+          <div class="schools">
+            <div class="school">
+              <p class="cue__date">2026 to present</p>
               <h3>Georgia Institute of Technology</h3>
               <p>M.S. Music Technology</p>
             </div>
-          </article>
-          <article class="row">
-            <p>Oct 2020 to Jul 2025</p>
-            <div>
+            <div class="school">
+              <p class="cue__date">2020 to 2025</p>
               <h3>University of California, San Diego</h3>
-              <p>
-                B.A. Interdisciplinary Computing and the Arts (Music), minor in Computer Science
-              </p>
+              <p>B.A. Interdisciplinary Computing and the Arts (Music), minor in Computer Science</p>
             </div>
-          </article>
-          <article class="row">
-            <p>Audio</p>
-            <div>
-              <h3>Production and live AV</h3>
-              <p>
-                Recording, mixing, mastering, dialogue editing, Foley, field recording, synthesis,
-                restoration, Dante, QLab, OBS, video switching.
-              </p>
-            </div>
-          </article>
-          <article class="row">
-            <p>Software</p>
-            <div>
-              <h3>Tools</h3>
-              <p>
-                Ableton Live, Studio One, Reaper, iZotope RX, DaVinci Resolve, Premiere Pro, Unity,
-                FMOD, Pure Data, Max
-              </p>
-            </div>
-          </article>
-          <article class="row">
-            <p>Code</p>
-            <div>
-              <h3>Programming</h3>
-              <p>Python, C++, C#, JavaScript, Java, HTML, CSS</p>
-            </div>
-          </article>
-          <article class="row">
-            <p>Oct 2025</p>
-            <div>
-              <h3>Certification</h3>
-              <p>Dante Level 1</p>
-            </div>
-          </article>
+          </div>
+
+          <!-- To add a skill, copy one <li> line -->
+          <h4 class="skill-title">Audio and live AV</h4>
+          <ul class="tags">
+              <li>Recording</li>
+              <li>Mixing</li>
+              <li>Mastering</li>
+              <li>Dialogue editing</li>
+              <li>Foley</li>
+              <li>Field recording</li>
+              <li>Synthesis</li>
+              <li>Restoration</li>
+              <li>Video switching</li>
+              <li>Dante (Level 1 certified)</li>
+          </ul>
+          <h4 class="skill-title">Software</h4>
+          <ul class="tags">
+              <li>Ableton Live</li>
+              <li>Studio One</li>
+              <li>Reaper</li>
+              <li>iZotope RX</li>
+              <li>QLab</li>
+              <li>OBS</li>
+              <li>DaVinci Resolve</li>
+              <li>Premiere Pro</li>
+              <li>Unity</li>
+              <li>FMOD</li>
+              <li>Pure Data</li>
+              <li>Max</li>
+          </ul>
+          <h4 class="skill-title">Programming</h4>
+          <ul class="tags">
+              <li>Python</li>
+              <li>C++</li>
+              <li>C#</li>
+              <li>JavaScript</li>
+              <li>Java</li>
+              <li>HTML</li>
+              <li>CSS</li>
+          </ul>
         </div>
       </section>
+
+      
       <!-- ===== Contact ===== -->
       <section class="wrap block" id="contact">
         <h2>Contact</h2>
