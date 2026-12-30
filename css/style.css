@@ -348,32 +348,113 @@ audio {
 }
 
 /* 9. Contact form */
+/* two columns on larger screens */
+@media (min-width: 761px) {
+  #contact {
+    grid-template-columns: 1fr 420px; /* 420px = form width */
+    gap: 64px;
+    align-items: start;
+  }
+}
+
+/* email and LinkedIn chips */
+.contact-links {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+  margin-top: 20px;
+}
+.contact-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 12px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  color: var(--text);
+  font-size: 0.95rem;
+  text-decoration: none;
+  transition: 0.25s;
+}
+.contact-links a:hover {
+  color: var(--violet);
+  border-color: var(--violet);
+  transform: translateY(-2px);
+  box-shadow: 0 0 12px #8f7cff59;
+}
+.contact-links img {
+  width: 16px;
+  height: 16px;
+}
+
+/* form panel */
 .contact-form {
   display: grid;
-  gap: 14px;
-  max-width: 520px;
-  margin-top: 28px;
+  gap: 12px;
+  padding: 16px;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: #ffffff08;
 }
+
+/* fields: the label sits inside, then floats up when you type */
 .contact-field {
-  display: flex;
-  flex-direction: column-reverse;
-  gap: 4px;
+  position: relative;
+}
+.contact-field input,
+.contact-field textarea {
+  display: block;
+  width: 100%;
+  padding: 12px;
+  font: 300 0.95rem/1.5 var(--sans);
+  color: var(--text);
+  background: #0a0c12;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  outline: none;
+  resize: vertical;
 }
 .contact-field label {
+  position: absolute;
+  left: 10px;
+  top: 13px;
+  padding: 0 6px;
+  border-radius: 6px;
   color: var(--muted);
-  font-size: 0.9rem;
+  font-size: 0.95rem;
+  line-height: 1.4;
+  pointer-events: none;
+  transition: 0.3s;
 }
-input,
-textarea {
-  font: inherit;
+.contact-field input:focus,
+.contact-field textarea:focus {
+  border-color: var(--violet);
+  box-shadow: 0 0 0 3px #8f7cff2e;
+}
+.contact-field input:focus + label,
+.contact-field textarea:focus + label,
+.contact-field input:not(:placeholder-shown) + label,
+.contact-field textarea:not(:placeholder-shown) + label {
+  top: -9px;
+  font-size: 0.8rem;
   color: var(--text);
-  background: var(--panel);
-  border: 1px solid var(--line);
-  border-radius: 8px;
-  padding: 10px 12px;
+  background: #0a0c12;
 }
+
+/* send button with a soft glow */
 .contact-submit {
   justify-self: start;
+  padding: 8px 28px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  font-weight: 500;
+  box-shadow: 0 0 12px #907cff54, 0 0 28px #ff6f9d52;
+  transition: 0.3s;
+}
+.contact-submit:hover {
+  border-color: var(--violet);
+  transform: translateY(-3px);
 }
 
 /* 10. Footer */
