@@ -1,0 +1,321 @@
+/* =========================================================
+   JERSON PEREZ: academic portfolio
+   1. Colors and fonts   2. Basics      3. Header and nav
+   4. Introduction       5. Drum bar    6. Page sections
+   7. Project cards      8. Project pages
+   9. Contact form       10. Footer     11. Phones
+   ========================================================= */
+
+/* 1. Colors and fonts: change them here and the whole site follows */
+:root {
+  --bg: #07080b;
+  --panel: #10121a;
+  --text: #e9ecf3;
+  --muted: #9aa3b4;
+  --line: #242732;
+  --violet: #8f7cff;
+  --pink: #ff6f9c;
+  --serif: Spectral, Georgia, serif;
+  --sans: Outfit, system-ui, sans-serif;
+}
+
+/* 2. Basics */
+* {
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+}
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font: 300 17px/1.7 var(--sans);
+}
+a {
+  color: var(--violet);
+  text-underline-offset: 4px;
+}
+a:hover {
+  color: var(--pink);
+}
+:focus-visible {
+  outline: 2px solid var(--pink);
+  outline-offset: 3px;
+}
+img {
+  max-width: 100%;
+  display: block;
+}
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--serif);
+  font-weight: 500;
+  line-height: 1.2;
+  margin: 0;
+}
+h1 {
+  font-size: clamp(3rem, 8vw, 5.5rem);
+  letter-spacing: -0.03em;
+}
+h2 {
+  font-size: 1.6rem;
+}
+h3 {
+  font-size: 1.25rem;
+}
+h4 {
+  font-size: 1.1rem;
+}
+/* Keeps every section the same width and centered */
+.wrap {
+  width: min(1040px, 90%);
+  margin-inline: auto;
+}
+.skip-link {
+  position: absolute;
+  left: -999px;
+}
+.skip-link:focus {
+  left: 12px;
+  top: 8px;
+}
+
+/* 3. Header and navigation */
+.top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  padding: 20px 0;
+}
+.brand {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, var(--violet), var(--pink));
+  color: #fff;
+  font-weight: 700;
+  text-decoration: none;
+}
+nav {
+  display: flex;
+  gap: 28px;
+}
+nav a {
+  color: var(--muted);
+  text-decoration: none;
+  font-size: 0.95rem;
+}
+.nav-toggle {
+  display: none;
+}
+
+/* 4. Introduction: text on the left, picture on the right */
+.hero {
+  display: grid;
+  grid-template-columns: 1fr 300px;
+  gap: 64px;
+  align-items: center;
+  padding: 48px 0;
+}
+.hero p {
+  color: var(--muted);
+  max-width: 60ch;
+}
+.hero .lead {
+  font: 500 1.6rem/1.4 var(--serif);
+  color: var(--text);
+}
+.hero img {
+  width: 100%;
+  aspect-ratio: 4/5;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+/* 5. Drum bar */
+.score {
+  margin-block: 0 40px;
+  padding: 0;
+}
+.score svg {
+  width: 100%;
+  height: auto;
+  stroke: var(--muted);
+  fill: var(--text);
+}
+.score figcaption {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  flex-wrap: wrap;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+button {
+  font: inherit;
+  cursor: pointer;
+  background: none;
+  color: var(--text);
+  border: 1px solid var(--violet);
+  border-radius: 8px;
+  padding: 9px 18px;
+}
+button:hover {
+  background: #8f7cff22;
+}
+
+/* 6. Page sections: heading on the left, content on the right */
+.block {
+  display: grid;
+  grid-template-columns: 220px minmax(0, 1fr);
+  gap: 40px;
+  border-top: 1px solid var(--line);
+  padding: 56px 0;
+}
+.block p,
+.block li {
+  color: var(--muted);
+  max-width: 68ch;
+}
+.block div > p:first-child {
+  margin-top: 0;
+}
+.row {
+  display: grid;
+  grid-template-columns: 150px 1fr;
+  gap: 24px;
+  margin-bottom: 28px;
+}
+.row p {
+  margin: 0;
+}
+
+/* 7. Project cards */
+.block h3 + .cards {
+  margin: 16px 0 44px;
+}
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 24px;
+}
+.card {
+  display: block;
+  border-top: 2px solid var(--line);
+  padding-top: 14px;
+  color: var(--text);
+  text-decoration: none;
+}
+.card:hover {
+  border-color: var(--violet);
+  color: var(--text);
+}
+.card img {
+  width: 100%;
+  aspect-ratio: 16/10;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 12px;
+}
+.card p {
+  margin: 4px 0 0;
+  font-size: 0.95rem;
+}
+
+/* 8. Project pages */
+/* Artwork keeps its own shape instead of the portrait crop */
+.hero img.artwork {
+  aspect-ratio: auto;
+}
+.project-title {
+  font-size: clamp(2.2rem, 5vw, 3.6rem);
+}
+.block figure {
+  margin: 0 0 20px;
+}
+audio {
+  width: 100%;
+  max-width: 520px;
+}
+
+/* 9. Contact form */
+.contact-form {
+  display: grid;
+  gap: 14px;
+  max-width: 520px;
+  margin-top: 28px;
+}
+.contact-field {
+  display: flex;
+  flex-direction: column-reverse;
+  gap: 4px;
+}
+.contact-field label {
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+input,
+textarea {
+  font: inherit;
+  color: var(--text);
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 10px 12px;
+}
+.contact-submit {
+  justify-self: start;
+}
+
+/* 10. Footer */
+footer {
+  border-top: 1px solid var(--line);
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0 24px;
+  color: var(--muted);
+  font-size: 0.9rem;
+  padding: 16px 0;
+}
+
+/* 11. Phones and small tablets */
+@media (max-width: 760px) {
+  .hero,
+  .block {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 28px;
+  }
+  .hero img {
+    max-width: 300px;
+  }
+  .row {
+    grid-template-columns: 1fr;
+    gap: 4px;
+  }
+  .nav-toggle {
+    display: block;
+  }
+  nav {
+    display: none;
+    width: 100%;
+    flex-direction: column;
+    gap: 12px;
+    padding-top: 16px;
+  }
+  nav.is-open {
+    display: flex;
+  }
+}
+/* Turns off smooth scrolling for people who prefer less motion */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}

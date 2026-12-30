@@ -1,0 +1,361 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Jerson Perez | Music Technology</title>
+    <meta
+      name="description"
+      content="Jerson Perez | Music Technology. Music technology, sound design and VR audio."
+    />
+    <link rel="icon" href="favicon_io/favicon.ico" />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;500;700&family=Spectral:wght@500&display=swap"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <!-- ===== Header and navigation ===== -->
+    <header class="wrap top">
+      <a class="brand" href="index.html" aria-label="Jerson Perez home">JP</a>
+      <button class="nav-toggle" type="button" aria-controls="siteNav" aria-expanded="false">
+        Menu
+      </button>
+      <nav id="siteNav" aria-label="Main">
+        <a href="index.html#about">About</a><a href="index.html#research">Research</a
+        ><a href="index.html#projects">Projects</a><a href="index.html#experience">Experience</a
+        ><a href="index.html#contact">Contact</a
+        ><a href="assets/JersonPerezResume.pdf" target="_blank">Resume (PDF)</a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <!-- ===== Introduction ===== -->
+      <div class="wrap hero">
+        <div>
+          <h1>Jerson Perez</h1>
+          <p class="lead">I study sound and musical interaction in virtual reality.</p>
+          <p>M.S. Music Technology student at Georgia Tech, in Alexandria Smith’s CMTL lab.</p>
+        </div>
+        <img src="images/bioPic.webp" alt="Portrait of Jerson Perez" />
+      </div>
+      <!-- ===== Playable drum bar (drawn by js/main.js) ===== -->
+      <figure class="wrap score">
+        <svg
+          id="score"
+          viewBox="0 0 800 130"
+          role="img"
+          aria-label="One bar of drum notation: eighth-note hi-hat, snare and kick"
+        ></svg>
+        <figcaption>
+          <button type="button" id="play" aria-pressed="false">Play this bar</button
+          ><span>Synthesized live in your browser. I’ve been drumming since childhood.</span>
+        </figcaption>
+      </figure>
+      <!-- ===== About ===== -->
+      <section class="wrap block" id="about">
+        <h2>About</h2>
+        <div>
+          <p>
+            Jerson Perez is a music technologist, sound designer, and musician currently pursuing an
+            M.S. in Music Technology at the Georgia Institute of Technology. He graduated from the
+            University of California, San Diego with a B.A. in Interdisciplinary Computing and the
+            Arts (Music) and a minor in Computer Science.
+          </p>
+          <p>
+            His work spans theatrical sound design, audio production, field recording, and
+            interactive audio. He has a particular interest in spatial sound and virtual reality.
+            His creative process draws from electronic production, acoustic instrumentation, and
+            sound experimentation.
+          </p>
+          <p>
+            Outside of his work in sound design and technology, Jerson is an active musician and
+            drummer. He has performed with various bands and musical projects, contributed as a
+            session musician, and developed his own music as
+            <a href="https://jersonrivas.com" target="_blank" rel="noopener">Jerson Rivas</a>.
+          </p>
+          <p>
+            Drumming has been a central part of his musical background since childhood, shaping his
+            approach to rhythm, arrangement, and performance. His live experience includes winning
+            Battle of the Bands competitions at both UCSD and Georgia Tech, as well as performing at
+            UCSD's 2025 Sun God Festival. He was also recognized by the UC San Diego Musicians Club
+            as Best Drummer in both 2024 and 2025.
+          </p>
+        </div>
+      </section>
+      <!-- ===== Research interests ===== -->
+      <section class="wrap block" id="research">
+        <h2>Research interests</h2>
+        <div>
+          <article class="row">
+            <p>VR and XR</p>
+            <div>
+              <h3>Percussion in virtual reality</h3>
+              <p>What makes a virtual drum feel playable and expressive?</p>
+            </div>
+          </article>
+          <article class="row">
+            <p>Audio systems</p>
+            <div>
+              <h3>Latency on standalone headsets</h3>
+              <p>How does delay between a gesture and its sound shape the way people play?</p>
+            </div>
+          </article>
+          <article class="row">
+            <p>Analysis</p>
+            <div>
+              <h3>Multimodal transcription</h3>
+              <p>
+                How can video of a performer’s hands and strikes help transcribe what audio alone
+                misses?
+              </p>
+            </div>
+          </article>
+        </div>
+      </section>
+      <!-- ===== Projects ===== -->
+      <section class="wrap block" id="projects">
+        <h2>Projects</h2>
+        <div>
+          <!-- To add a project, copy one <a class="card"> line and edit it -->
+          <h3>VR and interactive audio</h3>
+          <div class="cards">
+            <a class="card" href="projects/psychic-room.html" target="_blank" rel="noopener"
+              ><h4>Psychic Room</h4>
+              <p>Spatial sound zones shaped by movement.</p></a
+            ><a class="card" href="projects/virtual-drumset.html" target="_blank" rel="noopener"
+              ><h4>Virtual drumset</h4>
+              <p>Unity and FMOD for Meta Quest 3. In progress.</p></a
+            ><a
+              class="card"
+              href="https://github.com/Ironhide692/Digital-pedalboard/tree/main/final"
+              target="_blank"
+              rel="noopener"
+              ><h4>Digital guitar pedalboard</h4>
+              <p>Effects built in Pure Data. Code on GitHub.</p></a
+            >
+          </div>
+          <h3>Sound design</h3>
+          <div class="cards">
+            <a class="card" href="projects/sleepy-hollow.html" target="_blank" rel="noopener"
+              ><img src="images/sleepy-hollow.webp" alt="" loading="lazy" />
+              <h4>The Legend of Sleepy Hollow</h4>
+              <p>Underscore and QLab cues.</p></a
+            ><a class="card" href="projects/motherloss.html" target="_blank" rel="noopener"
+              ><img src="images/motherloss.webp" alt="" loading="lazy" />
+              <h4>Motherloss</h4>
+              <p>Assistant sound design and recording.</p></a
+            ><a class="card" href="projects/bench-play.html" target="_blank" rel="noopener"
+              ><img src="images/benchplay.webp" alt="" loading="lazy" />
+              <h4>The Bench Play</h4>
+              <p>Voice editing, ambience and music.</p></a
+            ><a class="card" href="projects/native-garden.html" target="_blank" rel="noopener"
+              ><img src="images/Californiapoppy.webp" alt="" loading="lazy" />
+              <h4>San Diego Native Garden</h4>
+              <p>Soundscape from plant biosignals.</p></a
+            >
+          </div>
+          <h3>Recording and production</h3>
+          <div class="cards">
+            <a class="card" href="projects/hiraeth.html" target="_blank" rel="noopener"
+              ><img src="images/HiraethCover.webp" alt="" loading="lazy" />
+              <h4>Hiraeth</h4>
+              <p>Concept album and senior project.</p></a
+            ><a class="card" href="https://youtu.be/buwfwye8jFE" target="_blank" rel="noopener"
+              ><img src="images/EstebanRecital.webp" alt="" loading="lazy" />
+              <h4>Esteban’s master’s recital</h4>
+              <p>Recording, filming, editing and mastering. On YouTube.</p></a
+            ><a class="card" href="https://youtu.be/jQoamaPrkAc" target="_blank" rel="noopener"
+              ><img src="images/IconicCover.webp" alt="" loading="lazy" />
+              <h4>Iconic: Chronicles</h4>
+              <p>Concert direction, filming and audio. On YouTube.</p></a
+            >
+          </div>
+        </div>
+      </section>
+      <!-- ===== Experience ===== -->
+      <section class="wrap block" id="experience">
+        <h2>Experience</h2>
+        <div>
+          <article class="row">
+            <p>Oct 2026 to present</p>
+            <div>
+              <h3>Stream Team Member, Georgia Tech School of Music</h3>
+              <p>
+                Live audio, multicamera video, recording and livestreaming for concerts, including
+                the Guthman Musical Instrument Competition. OBS, Sony HXR-NX800, Blackmagic
+                switchers and SKAARHOJ PTZ control.
+              </p>
+            </div>
+          </article>
+          <article class="row">
+            <p>Oct 2026 to present</p>
+            <div>
+              <h3>Audio Visual Crew, Georgia Tech Student Center</h3>
+              <p>Equipment checks, projection and room audio troubleshooting, and event support.</p>
+            </div>
+          </article>
+          <article class="row">
+            <p>May 2025 to Apr 2026</p>
+            <div>
+              <h3>Sound Designer, Theatre School at North Coast Rep</h3>
+              <p>Field recording, Foley, synthesis and QLab cue programming.</p>
+            </div>
+          </article>
+          <article class="row">
+            <p>Dec 2024 to May 2025</p>
+            <div>
+              <h3>Sound Design, Company 157</h3>
+              <p>
+                Assistant sound designer, and lead sound designer for the Wagner New Play Festival.
+              </p>
+            </div>
+          </article>
+          <article class="row">
+            <p>Jan to Jun 2025</p>
+            <div>
+              <h3>Assistant Sound Designer, UC San Diego Theatre</h3>
+              <p>Dialogue recording and editing, playback and multi-speaker workflows.</p>
+            </div>
+          </article>
+          <article class="row">
+            <p>UC San Diego</p>
+            <div>
+              <h3>Computer Engineer, KSDT Radio</h3>
+              <p>Broadcast infrastructure, website redesign and digital audio systems.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+      <!-- ===== Education and skills ===== -->
+      <section class="wrap block" id="education">
+        <h2>Education and skills</h2>
+        <div>
+          <article class="row">
+            <p>Aug 2026 to present</p>
+            <div>
+              <h3>Georgia Institute of Technology</h3>
+              <p>M.S. Music Technology</p>
+            </div>
+          </article>
+          <article class="row">
+            <p>Oct 2020 to Jul 2025</p>
+            <div>
+              <h3>University of California, San Diego</h3>
+              <p>
+                B.A. Interdisciplinary Computing and the Arts (Music), minor in Computer Science
+              </p>
+            </div>
+          </article>
+          <article class="row">
+            <p>Audio</p>
+            <div>
+              <h3>Production and live AV</h3>
+              <p>
+                Recording, mixing, mastering, dialogue editing, Foley, field recording, synthesis,
+                restoration, Dante, QLab, OBS, video switching.
+              </p>
+            </div>
+          </article>
+          <article class="row">
+            <p>Software</p>
+            <div>
+              <h3>Tools</h3>
+              <p>
+                Ableton Live, Studio One, Reaper, iZotope RX, DaVinci Resolve, Premiere Pro, Unity,
+                FMOD, Pure Data, Max
+              </p>
+            </div>
+          </article>
+          <article class="row">
+            <p>Code</p>
+            <div>
+              <h3>Programming</h3>
+              <p>Python, C++, C#, JavaScript, Java, HTML, CSS</p>
+            </div>
+          </article>
+          <article class="row">
+            <p>Oct 2025</p>
+            <div>
+              <h3>Certification</h3>
+              <p>Dante Level 1</p>
+            </div>
+          </article>
+        </div>
+      </section>
+      <!-- ===== Contact ===== -->
+      <section class="wrap block" id="contact">
+        <h2>Contact</h2>
+        <div>
+          <p>I’m looking for research collaborations and internships in music technology.</p>
+          <p>
+            <a href="mailto:perezjersonn6@gmail.com">perezjersonn6@gmail.com</a><br /><a
+              href="https://www.linkedin.com/in/jerson-perez-a0ab49135/"
+              target="_blank"
+              rel="noopener"
+              >LinkedIn</a
+            >
+          </p>
+          <form
+            class="contact-form"
+            action="https://formspree.io/f/mgvnbkrb"
+            method="POST"
+            aria-label="Contact form"
+          >
+            <input
+              type="hidden"
+              name="_subject"
+              value="New message from the Jerson Perez website"
+            />
+            <div class="contact-field">
+              <input
+                id="contact-name"
+                name="name"
+                type="text"
+                placeholder=" "
+                autocomplete="name"
+                required
+              />
+              <label for="contact-name">Full name</label>
+            </div>
+            <div class="contact-field">
+              <input
+                id="contact-email"
+                name="email"
+                type="email"
+                placeholder=" "
+                autocomplete="email"
+                required
+              />
+              <label for="contact-email">Email address</label>
+            </div>
+            <div class="contact-field contact-field--message">
+              <textarea
+                id="contact-message"
+                name="message"
+                rows="6"
+                placeholder=" "
+                required
+              ></textarea>
+              <label for="contact-message">Your message</label>
+            </div>
+            <button class="button button--solid contact-submit" type="submit">Send message</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <!-- ===== Footer ===== -->
+    <footer class="wrap">
+      <p>© <span id="year"></span> Jerson Perez</p>
+      <p>
+        I also write and perform music as
+        <a href="https://jersonrivas.com" target="_blank" rel="noopener">Jerson Rivas</a>.
+      </p>
+    </footer>
+    <script src="js/main.js" defer></script>
+  </body>
+</html>

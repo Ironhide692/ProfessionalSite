@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Virtual drumset for Meta Quest 3 | Jerson Perez</title>
+    <meta
+      name="description"
+      content="Virtual drumset for Meta Quest 3 | Jerson Perez. Music technology, sound design and VR audio."
+    />
+    <link rel="icon" href="../favicon_io/favicon.ico" />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;500;700&family=Spectral:wght@500&display=swap"
+    />
+    <link rel="stylesheet" href="../css/style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <!-- ===== Header and navigation ===== -->
+    <header class="wrap top">
+      <a class="brand" href="../index.html" aria-label="Jerson Perez home">JP</a>
+      <button class="nav-toggle" type="button" aria-controls="siteNav" aria-expanded="false">
+        Menu
+      </button>
+      <nav id="siteNav" aria-label="Main">
+        <a href="../index.html#about">About</a><a href="../index.html#research">Research</a
+        ><a href="../index.html#projects">Projects</a
+        ><a href="../index.html#experience">Experience</a><a href="../index.html#contact">Contact</a
+        ><a href="../assets/JersonPerezResume.pdf" target="_blank">Resume (PDF)</a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <div class="wrap hero">
+        <div>
+          <p><a href="../index.html#projects">Back to all projects</a></p>
+          <h1 class="project-title">Virtual drumset for Meta Quest 3</h1>
+          <p>In progress. A realistic, low-latency drum kit for practicing away from a real one.</p>
+        </div>
+        <!-- Add a screenshot: <img class="artwork" src="../images/your-file.webp" alt="Describe it"> -->
+      </div>
+      <!-- Built with -->
+      <section class="wrap block">
+        <h2>Built with</h2>
+        <div><p>Unity and FMOD Studio, for standalone Meta Quest 3.</p></div>
+      </section>
+      <!-- Design goals -->
+      <section class="wrap block">
+        <h2>Design goals</h2>
+        <div>
+          <ul>
+            <li>Velocity response that carries ghost notes and rimshots</li>
+            <li>Round-robin samples with small pitch and volume variation</li>
+            <li>Multi-microphone sound for each piece: close, overhead and room</li>
+            <li>Near-zero audio latency</li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <!-- ===== Footer ===== -->
+    <footer class="wrap">
+      <p>© <span id="year"></span> Jerson Perez</p>
+      <p>
+        I also write and perform music as
+        <a href="https://jersonrivas.com" target="_blank" rel="noopener">Jerson Rivas</a>.
+      </p>
+    </footer>
+    <script src="../js/main.js" defer></script>
+  </body>
+</html>
