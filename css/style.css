@@ -196,6 +196,16 @@ button:hover {
   margin: 0;
 }
 
+/* Photo under the About heading */
+.about-photo {
+  width: 100%;
+  max-width: 300px; /* keeps it from getting huge on phones */
+  aspect-ratio: 4 / 5; /* portrait crop */
+  object-fit: cover;
+  border-radius: 12px;
+  margin-top: 20px;
+}
+
 /* 7. Project cards */
 .block h3 + .cards {
   margin: 16px 0 44px;
@@ -317,5 +327,12 @@ footer {
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
+  }
+}
+
+/* Wider left column for About, on larger screens only */
+@media (min-width: 761px) {
+  #about {
+    grid-template-columns: 300px minmax(0, 1fr);
   }
 }
