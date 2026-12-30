@@ -25,37 +25,117 @@
         Menu
       </button>
       <nav id="siteNav" aria-label="Main">
-        <a href="../index.html#about">About</a><a href="../index.html#research">Research</a
-        ><a href="../index.html#projects">Projects</a
+        <a href="../index.html#about">About</a><a href="../index.html#projects">Projects</a
         ><a href="../index.html#experience">Experience</a><a href="../index.html#contact">Contact</a
         ><a href="../assets/JersonPerezResume.pdf" target="_blank">Resume (PDF)</a>
       </nav>
     </header>
 
     <main id="main">
+      <!-- ===== Title ===== -->
       <div class="wrap hero">
         <div>
           <p><a href="../index.html#projects">Back to all projects</a></p>
           <h1 class="project-title">Psychic Room</h1>
-          <p>An interactive VR audio project built in Unity.</p>
+          <p class="lead">A virtual room where walking around changes the composition.</p>
+          <p>Work in progress. Started as my final project for a history course at Georgia Tech.</p>
         </div>
-        <!-- Add a screenshot: <img class="artwork" src="../images/your-file.webp" alt="Describe it"> -->
       </div>
-      <!-- Overview -->
+
+      <!-- ===== Screenshot ===== -->
+      <figure class="wrap score">
+        <img src="../images/psychic-room.png" alt="A dim virtual room with three glowing rings on the floor" />
+        <figcaption>The three sound zones inside Psychic Room.</figcaption>
+      </figure>
+
+      <!-- ===== Overview ===== -->
       <section class="wrap block">
         <h2>Overview</h2>
         <div>
           <p>
-            An interactive environment featuring layered environmental, electronic and percussive
-            sound zones, using spatial triggers and movement to shape the soundscape.
+            Psychic Room is an interactive soundscape in virtual reality. The space is divided into
+            three areas, and moving between them lets you switch layers of sound on and off and
+            combine them into your own version of the piece.
           </p>
           <p>
-            It explores how layered audio, spatial placement and transitions can influence movement
-            and perception in VR.
+            Most XR music work I studied centers on virtual instruments or performance systems.
+            Here I wanted the environment itself to be the interface.
           </p>
         </div>
       </section>
-    </main>
+
+      <!-- ===== Inspiration ===== -->
+      <section class="wrap block">
+        <h2>Inspiration</h2>
+        <div>
+          <p>
+            The project responds to Myron Krueger’s responsive environments, especially
+            <em>Psychic Space</em> (1971), where walking across a floor of pressure sensors
+            generated electronic sound.
+          </p>
+          <p>
+            The sound design draws on soundscape composition and acoustic ecology, particularly
+            the work of Hildegard Westerkamp and Barry Truax: everyday environmental sounds that
+            often go unnoticed, combined with synthesis.
+          </p>
+        </div>
+      </section>
+
+      <!-- ===== Sound layers ===== -->
+      <section class="wrap block">
+        <h2>Four sound layers</h2>
+        <div>
+          <article class="row">
+            <p>Always on</p>
+            <div><h3>Ambient bed</h3><p>Pads, plucks, birds and wind.</p></div>
+          </article>
+          <article class="row">
+            <p>Layer 2</p>
+            <div><h3>Metallic and synthetic</h3><p>Entirely digital sound sources.</p></div>
+          </article>
+          <article class="row">
+            <p>Layer 3</p>
+            <div><h3>Rhythm</h3><p>Percussion, with water recordings used as percussive elements.</p></div>
+          </article>
+          <article class="row">
+            <p>Layer 4</p>
+            <div><h3>Natural textures</h3><p>Soft wind, animals, choir, and guitar processed to sound like whales.</p></div>
+          </article>
+        </div>
+      </section>
+
+      <!-- ===== How it works ===== -->
+      <section class="wrap block">
+        <h2>How it works</h2>
+        <div>
+          <p>
+            Built in Unity, with colliders that detect when the player enters an area and scripts
+            that fade that area’s layer in or out using Unity’s built-in audio system.
+          </p>
+          <p>
+            I composed in Ableton Live using my own field recordings, synthesis in Arturia
+            Pigments, and drums, maracas and guitar.
+          </p>
+        </div>
+      </section>
+
+      <!-- ===== Design decisions ===== -->
+      <section class="wrap block">
+        <h2>Design decisions</h2>
+        <div>
+          <p>
+            I envisioned a more complex system of zones, movement and layers, but I wanted to keep things simple for the first iteration.
+            The player can explore the space freely and entering a zone toggles its layer, which lets layers stack and gives people room
+            to experiment.
+          </p>
+          <p>
+            I had planned to use FMOD, but my Unity version was not listed as compatible, so I
+            rebuilt synchronized playback, layering and volume transitions with Unity’s audio. I plan to use FMOD in the next iteration
+            for more complex sound design and spatialization.
+          </p>
+        </div>
+      </section>
+
 
     <!-- ===== Footer ===== -->
     <footer class="wrap">
