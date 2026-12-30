@@ -100,6 +100,34 @@ if (score && play) {
   });
 }
 
+
+// Contact form: send in the background and show a message under the button
+const form = document.querySelector(".contact-form");
+if (form) {
+  const note = form.querySelector(".form-status");
+  const button = form.querySelector(".contact-submit");
+
+  form.addEventListener("submit", async (event) => {
+    event.preventDefault(); // stops the Formspree page from opening
+    button.disabled = true;
+    note.textContent = "Sending...";
+
+    try {
+      const response = await fetch(form.action, {
+        method: "POST",
+        body: new FormData(form),
+        headers: { Accept: "application/json" },
+      });
+      if (!response.ok) throw new Error("Form was not accepted");
+      form.reset();
+      note.textContent = "Thanks! Your message was sent. I will get back to you soon.";
+    } catch (error) {
+      note.textContent = "Something went wrong. Please try again or email me directly.";
+    }
+    button.disabled = false;
+  });
+}
+
 // Only one audio excerpt plays at a time
 const players = document.querySelectorAll("audio");
 players.forEach((player) =>

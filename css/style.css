@@ -458,6 +458,16 @@ audio {
   transform: translateY(-3px);
 }
 
+/* message shown after sending */
+.contact-form .form-status {
+  margin: 0;
+  font-size: 0.9rem;
+  color: var(--text);
+}
+.form-status:empty {
+  display: none;
+}
+
 /* 10. Footer */
 footer {
   border-top: 1px solid var(--line);
