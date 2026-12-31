@@ -6,8 +6,13 @@
     <title>Jerson Perez</title>
     <meta
       name="description"
-      content="Jerson Perez Website."
+      content="Jerson Perez, music technology M.S. student at Georgia Tech working on sound and musical interaction in virtual reality."
     />
+    <!-- Preview shown when the link is shared -->
+    <meta property="og:title" content="Jerson Perez" />
+    <meta property="og:description" content="Sound and musical interaction in virtual reality." />
+    <meta property="og:image" content="https://jersonperez.com/images/HomePic.jpg" />
+    <meta property="og:url" content="https://jersonperez.com/" />
     <link rel="icon" href="favicon_io/favicon.ico" />
     <link
       rel="stylesheet"
@@ -36,20 +41,20 @@
 
 
     <main id="main">
-      <!-- ===== Introduction ===== -->
-      <div class="wrap hero">
-        <div>
+      <!-- ===== Introduction: full-screen photo with the text on top ===== -->
+      <!-- To change the photo, replace images/HomePic.jpg -->
+      <div class="landing">
+        <img class="landing__photo" src="images/ucsdDrum.webp" alt="Jerson Perez playing drums on an outdoor stage" />
+        <div class="wrap landing__text">
           <h1>Jerson Perez</h1>
           <p class="lead">I study sound and musical interaction in virtual reality.</p>
           <p>M.S. Music Technology student at Georgia Tech, in Alexandria Smith’s CMTL lab.</p>
+          <p class="landing__links">
+            <a class="button" href="#projects">View projects</a>
+            <a class="button" href="assets/JersonPerezResume.pdf" target="_blank">Resume</a>
+          </p>
         </div>
-        <img src="images/HomePic.jpg" alt="Portrait of Jerson Perez" />
       </div>
-
-      <br />
-      <br />
-      <br />
-      <br />
 
 
       <!-- ===== Playable drum bar (drawn by js/main.js) ===== -->
@@ -75,7 +80,7 @@
         <!-- Left column: heading and photo -->
   <div>
     <h2>About</h2>
-    <img class="about-photo" src="images/meBio.png" alt="Portrait of Jerson Perez" />
+    <img class="about-photo" src="images/meBio.webp" alt="Portrait of Jerson Perez" />
   </div>
 
   <!-- Right column: your bio, leave it as it is -->
@@ -201,7 +206,8 @@
       </section>
 
       <!-- ===== Experience ===== -->
-      <!-- Filled note = current job (class "cue--now"), open note = past job -->
+      <!-- Two columns on computers, one on phones. Newest first, read left to right.
+           Filled note = current job (class "cue--now"), open note = past job -->
       <section class="wrap block" id="experience">
         <h2>Experience</h2>
         <ol class="cues">
@@ -313,7 +319,7 @@
         <p>Reach out for questions, research collaborations, internships, or any other inquiries.</p>
          
         <div class="contact-links">
-        <a href="mailto:perezjersonn6@gmail.com">
+        <a href="mailto:jperez381@gatech.edu">
           <i class="fa-solid fa-envelope" aria-hidden="true"></i>
             jperez381@gatech.edu
         </a>
